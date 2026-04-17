@@ -1,0 +1,44 @@
+{
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "cost_sensitive_risk": 0.0,
+  "confusion_matrix": [
+    [
+      155,
+      0,
+      0
+    ],
+    [
+      0,
+      161,
+      0
+    ],
+    [
+      0,
+      0,
+      168
+    ]
+  ],
+  "per_class": {
+    "background": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 155
+    },
+    "important": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 161
+    },
+    "critical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 168
+    }
+  },
+  "n_train": 1936,
+  "n_test": 484
+}

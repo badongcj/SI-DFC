@@ -1,0 +1,305 @@
+{
+  "n_samples": 2420,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "cost_sensitive_risk": 0.0,
+  "confusion_matrix": [
+    [
+      780,
+      0,
+      0
+    ],
+    [
+      0,
+      800,
+      0
+    ],
+    [
+      0,
+      0,
+      840
+    ]
+  ],
+  "per_class": {
+    "background": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 780
+    },
+    "important": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 800
+    },
+    "critical": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 840
+    }
+  },
+  "examples": [
+    {
+      "id": "shift_report_qa_00091",
+      "y_true": "background",
+      "y_pred": "background",
+      "priority_level": 1,
+      "criticality_prior": 0.1800521984380369,
+      "uncertainty": 9.989529206677616e-05,
+      "probs": {
+        "background": 0.9999001047079332,
+        "important": 7.075167013750877e-05,
+        "critical": 2.914362192918772e-05
+      }
+    },
+    {
+      "id": "vision_exception_00269",
+      "y_true": "important",
+      "y_pred": "important",
+      "priority_level": 2,
+      "criticality_prior": 0.5800733968133229,
+      "uncertainty": 0.0005080736819468301,
+      "probs": {
+        "background": 0.00017072455255458922,
+        "important": 0.9994919263180532,
+        "critical": 0.0003373491293922766
+      }
+    },
+    {
+      "id": "alarm_triage_00652",
+      "y_true": "critical",
+      "y_pred": "critical",
+      "priority_level": 3,
+      "criticality_prior": 0.9996609582687234,
+      "uncertainty": 0.0006772169832892638,
+      "probs": {
+        "background": 0.00013652649573756657,
+        "important": 0.0005406904875515836,
+        "critical": 0.9993227830167107
+      }
+    },
+    {
+      "id": "vision_exception_00025",
+      "y_true": "important",
+      "y_pred": "important",
+      "priority_level": 2,
+      "criticality_prior": 0.5814889245647484,
+      "uncertainty": 0.004141514438324223,
+      "probs": {
+        "background": 0.00030550182847293675,
+        "important": 0.9958584855616758,
+        "critical": 0.0038360126098512825
+      }
+    },
+    {
+      "id": "alarm_triage_00210",
+      "y_true": "critical",
+      "y_pred": "critical",
+      "priority_level": 3,
+      "criticality_prior": 0.9997921923640232,
+      "uncertainty": 0.0003980899833361251,
+      "probs": {
+        "background": 0.00010152460743916316,
+        "important": 0.0002965653758970625,
+        "critical": 0.9996019100166639
+      }
+    },
+    {
+      "id": "vision_exception_00106",
+      "y_true": "important",
+      "y_pred": "important",
+      "priority_level": 2,
+      "criticality_prior": 0.5800670310473633,
+      "uncertainty": 0.0003111784697156228,
+      "probs": {
+        "background": 7.763891453315085e-05,
+        "important": 0.9996888215302844,
+        "critical": 0.00023353955518243873
+      }
+    },
+    {
+      "id": "alarm_triage_00315",
+      "y_true": "critical",
+      "y_pred": "critical",
+      "priority_level": 3,
+      "criticality_prior": 0.9995576076307566,
+      "uncertainty": 0.00099484235027536,
+      "probs": {
+        "background": 6.139645531921514e-05,
+        "important": 0.0009334458949560778,
+        "critical": 0.9990051576497246
+      }
+    },
+    {
+      "id": "sensor_review_00087",
+      "y_true": "background",
+      "y_pred": "background",
+      "priority_level": 1,
+      "criticality_prior": 0.1807462740501919,
+      "uncertainty": 0.0018262052178276145,
+      "probs": {
+        "background": 0.9981737947821724,
+        "important": 0.001788605305778167,
+        "critical": 3.7599912049520967e-05
+      }
+    },
+    {
+      "id": "alarm_triage_00404",
+      "y_true": "critical",
+      "y_pred": "critical",
+      "priority_level": 3,
+      "criticality_prior": 0.9999089056637195,
+      "uncertainty": 0.00017781104901548606,
+      "probs": {
+        "background": 4.103423923501987e-05,
+        "important": 0.0001367768097804907,
+        "critical": 0.9998221889509845
+      }
+    },
+    {
+      "id": "alarm_triage_00741",
+      "y_true": "critical",
+      "y_pred": "critical",
+      "priority_level": 3,
+      "criticality_prior": 0.9998428417369044,
+      "uncertainty": 0.0002778331203910911,
+      "probs": {
+        "background": 0.0001011708813282343,
+        "important": 0.00017666223906277954,
+        "critical": 0.9997221668796089
+      }
+    },
+    {
+      "id": "sensor_review_00046",
+      "y_true": "background",
+      "y_pred": "background",
+      "priority_level": 1,
+      "criticality_prior": 0.1801585155122699,
+      "uncertainty": 0.0003901924363067799,
+      "probs": {
+        "background": 0.9996098075636932,
+        "important": 0.0003843863940515029,
+        "critical": 5.806042255267566e-06
+      }
+    },
+    {
+      "id": "maintenance_rca_00232",
+      "y_true": "background",
+      "y_pred": "background",
+      "priority_level": 1,
+      "criticality_prior": 0.1803192646427392,
+      "uncertainty": 0.00039066992561809233,
+      "probs": {
+        "background": 0.9996093300743819,
+        "important": 2.5826101612382708e-06,
+        "critical": 0.00038808731545695083
+      }
+    },
+    {
+      "id": "operator_guidance_00070",
+      "y_true": "important",
+      "y_pred": "important",
+      "priority_level": 2,
+      "criticality_prior": 0.5799840795476886,
+      "uncertainty": 0.0003746428881779007,
+      "probs": {
+        "background": 0.00021130544554420224,
+        "important": 0.9996253571118221,
+        "critical": 0.00016333744263383963
+      }
+    },
+    {
+      "id": "alarm_triage_00563",
+      "y_true": "critical",
+      "y_pred": "critical",
+      "priority_level": 3,
+      "criticality_prior": 0.9997023809574105,
+      "uncertainty": 0.0005739028134369439,
+      "probs": {
+        "background": 0.00014144965236489868,
+        "important": 0.00043245316107195136,
+        "critical": 0.9994260971865631
+      }
+    },
+    {
+      "id": "alarm_triage_00559",
+      "y_true": "critical",
+      "y_pred": "critical",
+      "priority_level": 3,
+      "criticality_prior": 0.999723681664899,
+      "uncertainty": 0.0005642532838739944,
+      "probs": {
+        "background": 9.832988968461324e-05,
+        "important": 0.000465923394189293,
+        "critical": 0.999435746716126
+      }
+    },
+    {
+      "id": "alarm_triage_00367",
+      "y_true": "critical",
+      "y_pred": "critical",
+      "priority_level": 3,
+      "criticality_prior": 0.99992131303643,
+      "uncertainty": 0.0001451985533963418,
+      "probs": {
+        "background": 4.4258927859186696e-05,
+        "important": 0.00010093962553724329,
+        "critical": 0.9998548014466037
+      }
+    },
+    {
+      "id": "operator_guidance_00296",
+      "y_true": "important",
+      "y_pred": "important",
+      "priority_level": 3,
+      "criticality_prior": 0.579990587800344,
+      "uncertainty": 0.001209696845620667,
+      "probs": {
+        "background": 0.0006310791156302421,
+        "important": 0.9987903031543793,
+        "critical": 0.0005786177299905148
+      }
+    },
+    {
+      "id": "alarm_triage_00217",
+      "y_true": "critical",
+      "y_pred": "critical",
+      "priority_level": 3,
+      "criticality_prior": 0.9998854772596608,
+      "uncertainty": 0.0002372275179329808,
+      "probs": {
+        "background": 3.721795701840015e-05,
+        "important": 0.00020000956091463114,
+        "critical": 0.999762772482067
+      }
+    },
+    {
+      "id": "sensor_review_00005",
+      "y_true": "background",
+      "y_pred": "background",
+      "priority_level": 1,
+      "criticality_prior": 0.18043464849731441,
+      "uncertainty": 0.0010507722611532433,
+      "probs": {
+        "background": 0.9989492277388468,
+        "important": 0.001016630373407791,
+        "critical": 3.414188774550321e-05
+      }
+    },
+    {
+      "id": "shift_report_qa_00159",
+      "y_true": "background",
+      "y_pred": "background",
+      "priority_level": 1,
+      "criticality_prior": 0.1800452284020221,
+      "uncertainty": 9.4728590412263e-05,
+      "probs": {
+        "background": 0.9999052714095877,
+        "important": 7.725962408550674e-05,
+        "critical": 1.7468966326724757e-05
+      }
+    }
+  ]
+}

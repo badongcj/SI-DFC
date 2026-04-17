@@ -1,0 +1,152 @@
+server:
+  host: 0.0.0.0
+  port: 8000
+  log_level: warning
+  seed: 42
+paths:
+  dataset_path: data/industrial_requests_visible.jsonl
+  hidden_labels_path: data/industrial_labels_hidden.jsonl
+  traces_dir: traces
+  results_dir: results
+  figs_dir: figs
+load:
+  qps_list:
+  - 0.7
+  duration_s: 60
+  warmup_s: 10
+  max_in_flight: 2048
+  replay_mode: sim
+  seed_list:
+  - 41
+  - 42
+  - 43
+  - 44
+  - 45
+backend:
+  type: simulator
+  simulator:
+    num_experts: 8
+    top_k: 1
+    quantum_ms: 2.0
+    prefill_cost_ms_per_token: 0.25
+    decode_cost_ms_per_token: 4.0
+    seed: 42
+scheduler:
+  phi_base: 3500.0
+  gamma: 1.0
+  delta_ms: 8.0
+  enable_aging: true
+  aging_eta: 0.02
+  non_preemptive_same_request: true
+  neutral_internal_deadline_ms: 7000
+  prefill_bonus: 900.0
+  first_decode_bonus: 700.0
+  late_decode_penalty: 30.0
+  score_margin_for_preempt: 35.0
+  risk_kappa: 5.5
+  risk_scale: 3200.0
+  uncertainty_boost: 0.2
+  first_token_guard: 0.5
+  slack_floor_ms: 1.0
+  preempt_risk_gap: 0.05
+  preempt_first_token_only: true
+  allow_same_level_first_token_preempt: false
+  preempt_progress_guard_quanta: 1
+  dispatch_policy: shared_potential
+  deadline_weight: 900.0
+  pressure_weight: 1400.0
+  priority_weight: 1.0
+routing:
+  enable_load_aware: true
+  lambda: 0.35
+  hotspot_experts:
+  - 0
+  - 1
+  hotspot_bias: 0.45
+  request_affinity_strength: 0.1
+  temporal_locality_span: 64
+  safe_top_m: 2
+  max_reroute_margin: 0.18
+  min_risk_gain: 0.02
+  risk_lambda_boost: 1.2
+  use_safe_guard: true
+  enable_static_reserve: false
+  reserve_groups:
+    '1':
+    - 4
+    - 5
+    - 6
+    - 7
+    '2':
+    - 2
+    - 3
+    - 4
+    - 5
+    '3':
+    - 0
+    - 1
+    - 2
+    - 3
+  reroute_policy: shared_potential
+workload:
+  seed: 42
+  context_truncate: 3072
+  threshold_up: 0.52
+  threshold_down: 0.34
+  critical_up: 0.76
+  critical_down: 0.6
+  ema_alpha: 0.7
+  priority_model_path: artifacts/priority_model_industrial.json
+  uncertainty_lambda: 0.2
+  realtime_keywords:
+  - 告警
+  - 报警
+  - 停机
+  - 跳闸
+  - 故障
+  - 紧急
+  - 危险
+  - 联锁
+  - 缺陷
+  - OCR
+  - 相机
+  - 复检
+  - NG
+  - 误检
+  - 处置
+  - 复位
+  - 隔离
+task:
+  realtime_ratio: 0.68
+  prefer_dataset_labels: true
+  disable_legacy_prompt_repeat_when_dataset_fields: true
+  slo_ms:
+    realtime: 5200
+    non_realtime: 18000
+  max_new_tokens:
+    realtime_min: 48
+    realtime_max: 120
+    non_realtime_min: 96
+    non_realtime_max: 260
+  prompt_repeat:
+    realtime_min: 1
+    realtime_max: 1
+    non_realtime_min: 1
+    non_realtime_max: 1
+  contract_scaling_by_class:
+    critical:
+      max_new_tokens_scale: 0.84
+      plant_runtime_ms_scale: 0.9
+      sim_runtime_scale: 0.9
+    important:
+      max_new_tokens_scale: 0.84
+      plant_runtime_ms_scale: 0.9
+      sim_runtime_scale: 0.9
+    background:
+      max_new_tokens_scale: 0.84
+      plant_runtime_ms_scale: 0.9
+      sim_runtime_scale: 0.9
+ablations:
+  disable_priority_classifier: false
+  disable_preemption: true
+  disable_load_aware_routing: false

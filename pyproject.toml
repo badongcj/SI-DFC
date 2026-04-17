@@ -1,0 +1,16 @@
+[project]
+name = "si-dfc-moe-serving"
+version = "0.2.0"
+description = "Semantic-intent-guided deadline-feasibility control for mixed-criticality MoE serving."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Anonymous"}]
+dependencies = []
+
+[tool.setuptools]
+packages = ["server", "workload", "metrics"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

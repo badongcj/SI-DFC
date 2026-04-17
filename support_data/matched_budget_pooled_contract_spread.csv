@@ -1,0 +1,3 @@
+setting,max_classwise_spread_output_budget_mid_tokens,max_classwise_spread_deadline_mid_ms,max_classwise_spread_ttft_target_mid_ms
+deployment_faithful,78.3,12839.7,1239.5
+matched_budget_pooled,2.0,421.0,42.9
